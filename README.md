@@ -29,7 +29,7 @@ coisas novas.
 
 | Seção | O que traz |
 |---|---|
-| **Home** | Apresentação com efeito de digitação e acesso rápido ao currículo |
+| **Home** | Apresentação com efeito de digitação |
 | **Sobre** | Minha trajetória, vivência em sistemas ERP e disponibilidade |
 | **Habilidades** | Stack organizada por categoria, com ícones de cada tecnologia |
 | **Projetos** | Trabalhos desenvolvidos, com descrição e tecnologias usadas |
@@ -42,7 +42,6 @@ coisas novas.
 - 📱 Layout responsivo para mobile, tablet e desktop
 - 🧩 Habilidades separadas por área, facilitando a leitura
 - 🚀 Navegação suave entre as seções
-- 📄 Download do currículo em PDF
 - ♿ HTML semântico e textos alternativos nas imagens
 
 ## 🛠️ Tecnologias Utilizadas
